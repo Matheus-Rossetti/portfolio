@@ -1,0 +1,99 @@
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: aquamarine;
+}
+.header_container{
+    height: 14rem;
+    width: 37rem;
+    background-color: blue;
+    border-radius: 13px;
+}
+
+.header_row_1 {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-evenly;
+    
+}
+.avatar {
+    height: 8rem;
+    width: 8rem;
+    background-color: grey;
+    border-radius: 50%;
+    margin: 1%;
+}
+
+.name  {
+    font-size: 2.2rem;
+    font-family: "Allerta Stencil", sans-serif;
+}
+
+.header_row_2 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    font-size: 1.3rem;
+    font-family: "Allerta", sans-serif;
+}
+
+.about_section {
+    width: 100%;
+    height: 15rem; /* TODO remove height and let it adapt to content inside it, use padding */
+    background-color: grey;
+}
+
+.skills_section {
+    background-color: red;
+    padding: 1rem;
+}
+
+.skill_title {
+    display: flex;
+    justify-content: center;
+    padding: 0.5rem;
+}
+
+.skill_cards {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+
+.skill_card {
+    height: 15rem;
+    width: 10rem;
+    background-color: rgb(27, 207, 63);
+}
+
+.projects_section {
+    background-color: purple;
+    padding: 1rem;
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 3rem;
+}
+
+.frevod {
+    height: 20rem;
+    background-color: white;
+}
+
+.VNgine {
+    height: 20rem;
+    background-color: rgb(60, 20, 181);
+}
+
+.Ontaroll {
+    height: 20rem;
+    background-color: rgb(190, 180, 37);
+}
