@@ -58,3 +58,4 @@ Sinta-se à vontade para entrar em contato comigo para discutir oportunidades ou
 - **Localização:** Jaraguá do Sul / SC
 - **Email:** matheuzdreher@gmail.com
 - **LinkedIn:** [matheus-rossetti-backend-dev](https://www.linkedin.com/in/matheus-rossetti-backend-dev)
+- **WhatsApp:** +55 47 9 96722579
